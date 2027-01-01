@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 
 
+# [v1.3.5](https://github.com/[secure]/link-updater/compare/v1.3.4...v1.3.5) (2027-01-01)
+
+
+
+## [1.3.5](https://github.com/[secure]/link-updater/compare/v1.3.4...v1.3.5) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** update dependency js-yaml to ^5.6.0 ([#175](https://github.com/[secure]/link-updater/issues/175)) ([b573234](https://github.com/[secure]/link-updater/commit/b57323494989860d12c3690f899e7c42018ac700))
+
 # [v1.3.4](https://github.com/[secure]/link-updater/compare/v1.3.3...v1.3.4) (2026-11-11)
 
 
