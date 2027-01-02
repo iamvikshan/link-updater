@@ -1,6 +1,6 @@
 {
   "name": "bun",
-  "image": "vikshan/bun:latest",
+  "image": "vikshan/bun:latest@sha256:24921f57e07a00038fd3600e0ade2f2064a9834bff53803e2bbd500bcd94489b",
   // Configure tool-specific properties.
   "customizations": {
     "vscode": {
